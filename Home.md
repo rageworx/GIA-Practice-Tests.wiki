@@ -1,4 +1,4 @@
-# Pre-installtion required
+# How to do ?
 
 ## Homebrew
 
