@@ -1,14 +1,14 @@
 # How to do ?
 
-## Homebrew
+## Install Homebrew if you don't have,
 
 If you don't have, see [here](https://docs.brew.sh/Installation).
 
-## Python 3
+## Install Python 3
 
 Install by `brew install python`
 
-### Notice dependency hell
+### Notice: Dependency hell !
 
 Python is full of dependency, it's like hell.
 
